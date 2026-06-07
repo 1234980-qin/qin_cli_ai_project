@@ -1,0 +1,9 @@
+CLIProxyAPI Version: dev, Commit: none, BuiltAt: unknown
+API server started successfully on: 127.0.0.1:8317
+server clients and configuration updated: 1 clients (0 auth entries + 0 Gemini API keys + 0 Claude API keys + 1 Codex keys + 0 Vertex-compat + 0 OpenAI-compat)
+Initializing Codex authentication...
+Initializing Codex authentication...
+Saving credentials to /Users/q/.cli-proxy-api/codex-15584159925@163.com-plus.json
+Authentication successful! Token saved to /Users/q/.cli-proxy-api/codex-15584159925@163.com-plus.json
+You can now use Codex services through this CLI
+Saving credentials to /Users/q/.cli-proxy-api/codex-15584159925@163.com-plus.json
